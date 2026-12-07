@@ -21,21 +21,19 @@ export default function About() {
           </h2>
 
           <p className="text-gray-700 leading-relaxed mb-6">
-            Lulusan Teknik Informatika dengan pengalaman sebagai{" "}
-            <strong>Full Stack Developer</strong> yang juga berpengalaman dalam
-            menangani deployment serta pengelolaan infrastruktur{" "}
-            <strong>staging &amp; production</strong>. Terbiasa merancang,
-            membangun, dan mengelola aplikasi web secara menyeluruh mulai dari
-            antarmuka, backend, hingga pengelolaan server dalam lingkungan
-            berbasis arsitektur microservices.
+            Lulusan Sarjana Terapan Teknik Informatika yang fokus merancang dan
+            membangun aplikasi web scalable dari sisi frontend, backend, hingga
+            deployment di lingkungan production.
           </p>
 
-<p className="text-gray-700 leading-relaxed">
-  Berpengalaman dalam pengembangan aplikasi berbasis arsitektur microservices, 
-  deployment aplikasi, serta pengelolaan performa sistem melalui monitoring dan troubleshooting yang terstruktur. 
-  Terbiasa membuat solusi yang stabil, efisien, dan 
-  siap digunakan di lingkungan production.
-</p>
+          <p className="text-gray-700 leading-relaxed">
+            Berpengalaman mengembangkan sistem web end-to-end menggunakan{" "}
+            <strong>React.js, Next.js, Vue.js, Laravel, Node.js, Express.js, dan Golang</strong>.
+            Terbiasa membangun REST API yang aman, mengelola basis data
+            relasional maupun NoSQL (PostgreSQL, MySQL, MongoDB, Redis), serta
+            memastikan performa aplikasi tetap stabil melalui otomatisasi CI/CD
+            dan manajemen server.
+          </p>
 
           {/* KONTRIBUSI */}
           <h3 className="text-2xl font-bold mt-12 mb-4 text-black">
@@ -43,10 +41,11 @@ export default function About() {
           </h3>
 
           <p className="text-gray-700 leading-relaxed">
-              Berpengalaman dalam deployment, maintenance, dan pengelolaan aplikasi
-              berbasis microservices pada VPS, termasuk konfigurasi Traefik dan manajemen
-              database. Merancang dan mengembangkan sistem web 
-              menggunakan Laravel, HTML, JavaScript, Vue.js, dan Next.js.
+            Merancang sistem bisnis seperti ERP, portal PPDB, dan marketplace
+            dengan implementasi RBAC, autentikasi JWT, serta integrasi API pihak
+            ketiga. Berpengalaman juga menangani containerization dan
+            infrastruktur menggunakan Docker Compose, Traefik, Nginx, serta
+            GitHub Actions pada Linux VPS.
           </p>
         </div>
 
