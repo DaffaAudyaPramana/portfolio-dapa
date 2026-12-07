@@ -1,44 +1,122 @@
-export const projects = [
-    {
-    title: "PPDB Online System",
-    company: "Nakala Digital",
+export interface Project {
+  title: string;
+  company?: string;
+  role: string;
+  period: string;
+  image: string;
+  description: string;
+  techStack: string[];
+}
+
+export const projects: Project[] = [
+  {
+    title: "JobFinance – Freight Forwarding & Financial ERP Web App",
+    role: "Full Stack Developer",
+    period: "Aug 2026 – Oct 2026",
+    image: "/projects/JobFinance.png",
+    description:
+      "Mengimplementasikan modul Job Order, Quotation, dan 6 dashboard berbasis peran (RBAC) untuk melindungi tarif vendor internal, dilengkapi alur konfirmasi Delivery Order (DO) dan unggah dokumen dengan sinkronisasi status dua arah yang teruji PHPUnit. Mengotomatisasi alat penggabungan multi-dokumen PDF menggunakan FPDI serta validasi penerbitan tunggal untuk Deklarasi Pabean (DNP), merancang model harga trucking multi-vendor, dan merestrukturisasi direktori pelanggan ekspor (consignee) & impor (shipper). Menangani deployment production, backup MySQL, resolusi konflik pada 80+ migrasi skema inkremental, serta idempotent seeding untuk master data (COA, pelabuhan, jenis biaya, unit kontainer) dan akun berbasis peran.",
+    techStack: [
+      "Laravel",
+      "PHP",
+      "MySQL",
+      "Blade",
+      "Vite",
+      "PHPUnit",
+      "FPDI",
+      "RBAC",
+    ],
+  },
+  {
+    title: "PPDB/SPMB Online – Al-Azhar Syifa Budi Parahyangan",
+    company: "PT. Nakala Digital",
+    role: "Full Stack Developer & DevOps Engineer Freelance",
+    period: "Jun 2026 – Sep 2026",
     image: "/projects/PPDB Online.png",
     description:
-      "Mengembangkan platform penerimaan digital dengan skalabilitas tinggi yang dirancang khusus untuk memproses pendaftaran bervolume besar, dilengkapi verifikasi dokumen yang aman dan transparansi real-time.",
+      "Mengembangkan sistem penerimaan peserta didik baru (PPDB/SPMB) berbasis web dengan skalabilitas tinggi menggunakan React.js, Node.js, Prisma, dan PostgreSQL dalam alur kerja Agile sprint. Bertanggung jawab atas integrasi RESTful API, autentikasi, verifikasi dokumen, perancangan skema database, dan Prisma migrations. Mengimplementasikan CI/CD dengan GitHub Actions, deployment backend berbasis container menggunakan Docker Compose, serta pengelolaan Linux VPS, Nginx, PM2, dan MySQL termasuk migrasi dari DigitalOcean ke KVM VPS.",
+    techStack: [
+      "React.js",
+      "Node.js",
+      "Prisma",
+      "PostgreSQL",
+      "Docker Compose",
+      "GitHub Actions",
+      "Nginx",
+      "PM2",
+    ],
   },
   {
     title: "HyperIndoStore",
     company: "HyperIndoStore",
+    role: "Full Stack Developer & DevOps Engineer",
+    period: "Apr 2026 – Jun 2026",
     image: "/projects/hyperindostore.png",
     description:
-      "Platform game service marketplace berbasis web yang dibangun menggunakan Next.js, Express.js, Prisma ORM, dan PostgreSQL, serta di deploy ke VPS DigitalOcean dengan Docker dan Nginx. Proyek ini mencakup sistem order, autentikasi, dashboard admin, database management, dan konfigurasi keamanan backend.",
-  },
-  {
-    title: "DoMyIkaDo",
-    company: "ULBI",
-    image: "/projects/do.my.id.png",
-    description:
-      "Selama bekerja di PT. Informatika Digital Bisnis, Bandung sebagai Fullstack Developer, saya mengembangkan platform tes IQ berbasis web yang dirancang untuk mendukung proses assessment secara digital bagi para mahasiswa. UI menggunakan HTML5 dan JavaScript (ES6), juga membangun layanan backend menggunakan Golang yang terintegrasi dengan MongoDB. Saya mengintegrasikan Golang dengan Google Cloud Function untuk membangun Event-Driven API untuk proses data secara otomatis, terstruktru dan berdasarkan trigger/event tertentu. Mengimplementasikan microservice Golang yang terhubung dengan WhatsApp API, sehingga sistem dapat secara otomatis mengirimkan informasi serta hasil tes IQ kepada pengguna.",
-  },
-  {
-    title: "Jatidiri App",
-    company: "PT Hexagon Karyatama Indonesia",
-    image: "/projects/Jatidiri.png",
-    description:
-      "Selama menjalani magang sebagai Front-end Developer di PT. Hexagon Karyatama Indonesia, Cimahi, saya terlibat dalam pengembangan antarmuka pengguna untuk sistem RMIB test menggunakan Vue.js. Dalam proyek ini, saya mengimplementasikan logika assessment untuk memastikan proses penilaian dan fungsi tes berjalan dengan akurat. Membangun serta mengimplementasikan antarmuka CMS untuk mendukung pengelolaan konten sistem. Dalam proses pengembangannya, saya bekerja sama dengan tim backend Laravel untuk memastikan integrasi fitur berjalan dengan baik dan menghasilkan aplikasi yang responsif serta mudah digunakan bagi para user.",
+      "Merancang dan mengembangkan platform game service marketplace berbasis web menggunakan Next.js, Express.js, Prisma ORM, dan PostgreSQL yang mencakup sistem order, dashboard admin, serta manajemen database. Dideploy dan dikelola pada DigitalOcean VPS menggunakan Docker Compose, Nginx, dan alur berbasis Git. Memperkuat keamanan aplikasi melalui implementasi autentikasi JWT, konfigurasi CORS, rate limiting, dan middleware akses API.",
+    techStack: [
+      "Next.js",
+      "Express.js",
+      "Prisma",
+      "PostgreSQL",
+      "JWT",
+      "Docker Compose",
+      "Nginx",
+      "DigitalOcean",
+    ],
   },
   {
     title: "Berkemah",
     company: "Berkemah",
+    role: "Front-end Developer",
+    period: "Sep 2025 – Oct 2025",
     image: "/projects/Berkemah.png",
     description:
-      "Selama proyek Berkemah, saya berperan sebagai Front-end Developer dalam pengembangan sistem kursus dan assessment test berbasis web menggunakan Laravel 12. Saya bertanggung jawab dalam mengimplementasikan berbagai komponen antarmuka pengguna yang terintegrasi dengan backend API, sehingga memastikan alur data antara frontend dan backend berjalan dengan baik.",
+      "Berperan sebagai Front-end Developer dalam pengembangan fitur kursus dan assessment test berbasis web menggunakan Laravel 12. Bertanggung jawab mengimplementasikan berbagai komponen antarmuka pengguna yang terintegrasi dengan backend API, serta memvalidasi fungsionalitas melalui proses quality control dan review mentor.",
+    techStack: ["Laravel 12", "PHP", "JavaScript", "REST API"],
+  },
+  {
+    title: "DoMyIkaDo",
+    company: "PT. Informatika Digital Bisnis",
+    role: "Full Stack Developer",
+    period: "Feb 2025 – Sep 2025",
+    image: "/projects/do.my.id.png",
+    description:
+      "Mengembangkan platform tes IQ berbasis web untuk mendukung proses assessment digital mahasiswa menggunakan HTML5 dan JavaScript (ES6) pada sisi antarmuka, serta Golang dan MongoDB pada layanan backend. Mengintegrasikan backend dengan Google Cloud Function untuk membangun Event-Driven API agar pemrosesan data berjalan otomatis dan terstruktur. Mengimplementasikan microservice Golang yang terhubung dengan WhatsApp API serta dijadwalkan menggunakan Cron-job untuk otomatisasi pengiriman informasi dan hasil tes.",
+    techStack: [
+      "Golang",
+      "MongoDB",
+      "HTML5",
+      "JavaScript (ES6)",
+      "Google Cloud Function",
+      "WhatsApp API",
+      "Cron-job",
+    ],
+  },
+  {
+    title: "Jatidiri App",
+    company: "PT. Hexagon Karyatama Indonesia",
+    role: "Front-end Developer Intern",
+    period: "Oct 2024 – Dec 2024",
+    image: "/projects/Jatidiri.png",
+    description:
+      "Terlibat dalam pengembangan antarmuka pengguna sistem RMIB test menggunakan Vue.js selama magang di PT. Hexagon Karyatama Indonesia, Cimahi. Mengimplementasikan logika assessment untuk memastikan akurasi penilaian dan fungsi tes, membangun logika serta antarmuka CMS untuk pengelolaan konten sistem, dan berkolaborasi dengan tim backend Laravel dalam integrasi REST API.",
+    techStack: ["Vue.js", "JavaScript", "Laravel", "REST API", "CMS"],
   },
   {
     title: "Wegotour",
     company: "ULBI",
+    role: "Full Stack Developer",
+    period: "Jan 2024 – Mar 2024",
     image: "/projects/Wegotour.png",
     description:
-      "Wegotour adalah tugas kuliah saya, sebuah platform web informasi pariwisata yang dikembangkan untuk menyediakan berbagai informasi destinasi wisata secara digital. Pada proyek ini, saya mengembangkan halaman web menggunakan HTML5 dan JavaScript (ES6) untuk menghadirkan UI yang interaktif dan responsif. Untuk backend saya menggunakan Golang yang terintegrasi dengan MongoDB sebagai sistem basis data untuk pengelolaan informasi wisata. Mengimplementasikan Event-Driven API berbasis serverless menggunakan Google Cloud Function.",
+      "Platform web informasi pariwisata responsif yang dikembangkan menggunakan HTML5 dan JavaScript (ES6) pada sisi antarmuka untuk menyajikan berbagai informasi destinasi wisata secara digital. Layanan backend dibangun menggunakan Golang yang terintegrasi dengan MongoDB, serta mengimplementasikan serverless Event-Driven API menggunakan Google Cloud Function.",
+    techStack: [
+      "Golang",
+      "MongoDB",
+      "HTML5",
+      "JavaScript (ES6)",
+      "Google Cloud Function",
+    ],
   },
 ];
