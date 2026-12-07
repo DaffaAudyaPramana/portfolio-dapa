@@ -54,39 +54,39 @@ export default function About() {
 
           {/* GRID */}
           <div className="grid sm:grid-cols-2 gap-5">
-            <div className="p-5 rounded-xl bg-white border border-gray-200 shadow-sm hover:border-purple-500 transition group">
-              <h4 className="font-semibold text-gray-900 mb-2 group-hover:text-purple-600 transition">
+            <div className="p-5 rounded-xl bg-white border border-gray-200 shadow-sm hover:border-purple-500 hover:shadow-md transition group">
+              <h4 className="font-semibold text-gray-900 mb-2 group-hover:text-purple-700 transition">
                 Frontend
               </h4>
-              <p className="text-sm text-gray-600 leading-relaxed">
+              <p className="text-sm text-gray-700 leading-relaxed">
                 HTML5, Tailwind CSS, JavaScript, Vue.js, Next.js, React.js
               </p>
             </div>
 
-            <div className="p-5 rounded-xl bg-white border border-gray-200 shadow-sm hover:border-purple-500 transition group">
-              <h4 className="font-semibold text-gray-900 mb-2 group-hover:text-purple-600 transition">
+            <div className="p-5 rounded-xl bg-white border border-gray-200 shadow-sm hover:border-purple-500 hover:shadow-md transition group">
+              <h4 className="font-semibold text-gray-900 mb-2 group-hover:text-purple-700 transition">
                 Backend
               </h4>
-              <p className="text-sm text-gray-600 leading-relaxed">
+              <p className="text-sm text-gray-700 leading-relaxed">
                 Golang, PHP, Laravel, Node.js, Express.js, Prisma ORM, REST API,
                 Postman, Swagger
               </p>
             </div>
 
-            <div className="p-5 rounded-xl bg-white border border-gray-200 shadow-sm hover:border-purple-500 transition group">
-              <h4 className="font-semibold text-gray-900 mb-2 group-hover:text-purple-600 transition">
+            <div className="p-5 rounded-xl bg-white border border-gray-200 shadow-sm hover:border-purple-500 hover:shadow-md transition group">
+              <h4 className="font-semibold text-gray-900 mb-2 group-hover:text-purple-700 transition">
                 Database
               </h4>
-              <p className="text-sm text-gray-600 leading-relaxed">
+              <p className="text-sm text-gray-700 leading-relaxed">
                 MySQL, PostgreSQL, MongoDB, Redis
               </p>
             </div>
 
-            <div className="p-5 rounded-xl bg-white border border-gray-200 shadow-sm hover:border-purple-500 transition group">
-              <h4 className="font-semibold text-gray-900 mb-2 group-hover:text-purple-600 transition">
+            <div className="p-5 rounded-xl bg-white border border-gray-200 shadow-sm hover:border-purple-500 hover:shadow-md transition group">
+              <h4 className="font-semibold text-gray-900 mb-2 group-hover:text-purple-700 transition">
                 Cloud &amp; Deployment
               </h4>
-              <p className="text-sm text-gray-600 leading-relaxed">
+              <p className="text-sm text-gray-700 leading-relaxed">
                 Docker, Docker Compose, Traefik, Nginx, Git/GitHub, GitHub
                 Actions (CI/CD), DigitalOcean, Hostinger, Google Cloud Function,
                 PM2, Linux (Ubuntu)
