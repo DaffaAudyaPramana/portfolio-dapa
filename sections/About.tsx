@@ -19,17 +19,18 @@ export default function About() {
           </p>
 
           <h2 className="text-3xl md:text-4xl font-bold mb-6 leading-snug text-black">
-            Fullstack Developer & DevOps Engineer
+            Full Stack Developer
           </h2>
 
-<p className="text-gray-700 leading-relaxed mb-6">
-    Lulusan Teknik Informatika dengan pengalaman sebagai{" "}
-    <strong>Fullstack Developer</strong> dan{" "}
-    <strong>Junior DevOps Engineer</strong>. Memiliki pengalaman dalam merancang,
-    membangun, dan mengelola aplikasi web mulai dari antarmuka,
-    backend, hingga deployment dan pengelolaan server dalam lingkungan berbasis
-    arsitektur microservices.
-</p>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Lulusan Teknik Informatika dengan pengalaman sebagai{" "}
+            <strong>Full Stack Developer</strong> yang juga berpengalaman dalam
+            menangani deployment serta pengelolaan infrastruktur{" "}
+            <strong>staging &amp; production</strong>. Terbiasa merancang,
+            membangun, dan mengelola aplikasi web secara menyeluruh mulai dari
+            antarmuka, backend, hingga pengelolaan server dalam lingkungan
+            berbasis arsitektur microservices.
+          </p>
 
 <p className="text-gray-700 leading-relaxed">
   Berpengalaman dalam pengembangan aplikasi berbasis arsitektur microservices, 
@@ -91,11 +92,11 @@ export default function About() {
 
     <div className="p-5 rounded-xl bg-white/5 backdrop-blur border border-white/10 hover:border-purple-500 transition group">
       <h4 className="font-semibold text-gray-800 mb-2 group-hover:text-purple-400 transition">
-        DevOps
+        Cloud &amp; Deployment
       </h4>
       <p className="text-sm text-gray-400">
-        Docker, Docker Compose, Traefik, Nginx, Linux VPS, Deployment, CI/CD,
-        Maintenance, Monitoring, dan Troubleshooting
+        Docker, Docker Compose, Traefik, Nginx, GitHub Actions (CI/CD),
+        DigitalOcean, Google Cloud Function, PM2, Linux (Ubuntu)
       </p>
     </div>
           {/* CONNECT */}
