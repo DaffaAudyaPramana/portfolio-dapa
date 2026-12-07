@@ -3,8 +3,6 @@ import {
   Linkedin,
   Github,
   Instagram,
-  Youtube,
-  Twitter,
 } from "lucide-react";
 
 export default function About() {
@@ -68,7 +66,7 @@ export default function About() {
         Frontend
       </h4>
       <p className="text-sm text-gray-400">
-        Laravel, JavaScript, Vue.js, Next.Js, React.Js
+        HTML5, Tailwind CSS, JavaScript, Vue.js, Next.js, React.js
       </p>
     </div>
 
@@ -77,7 +75,8 @@ export default function About() {
         Backend
       </h4>
       <p className="text-sm text-gray-400">
-        Golang, PHP, Express.js, Node.js
+        Golang, PHP, Laravel, Node.js, Express.js, Prisma ORM, REST API,
+        Postman, Swagger
       </p>
     </div>
 
@@ -86,7 +85,7 @@ export default function About() {
         Database
       </h4>
       <p className="text-sm text-gray-400">
-        MySQL, PostgreSQL, MongoDB, Prisma
+        MySQL, PostgreSQL, MongoDB, Redis
       </p>
     </div>
 
@@ -95,8 +94,8 @@ export default function About() {
         Cloud &amp; Deployment
       </h4>
       <p className="text-sm text-gray-400">
-        Docker, Docker Compose, Traefik, Nginx, GitHub Actions (CI/CD),
-        DigitalOcean, Google Cloud Function, PM2, Linux (Ubuntu)
+        Docker, Docker Compose, Traefik, Nginx, Git/GitHub, GitHub Actions
+        (CI/CD), DigitalOcean, Google Cloud Function, PM2, Linux (Ubuntu)
       </p>
     </div>
           {/* CONNECT */}
@@ -112,26 +111,32 @@ export default function About() {
 <div className="flex flex-wrap gap-4">
   {[
     {
+      label: "Email",
       icon: <Mail size={18} />,
       link: "mailto:Daffaaudyapramana03@gmail.com",
     },
     {
+      label: "LinkedIn",
       icon: <Linkedin size={18} />,
       link: "https://linkedin.com/in/daffaaudyapramana",
     },
-    // {
-    //   icon: <Github size={18} />,
-    //   link: "https://github.com/DaffaAudyaPramana",
-    // },
     {
+      label: "GitHub",
+      icon: <Github size={18} />,
+      link: "https://github.com/daffaaudyapramana",
+    },
+    {
+      label: "Instagram",
       icon: <Instagram size={18} />,
       link: "https://instagram.com/audydaffpramn",
-    }
+    },
   ].map((item, index) => (
     <a
       key={index}
       href={item.link}
       target="_blank"
+      rel="noopener noreferrer"
+      aria-label={item.label}
       className="w-11 h-11 flex items-center justify-center rounded-full 
                  border border-gray-300 bg-white text-black 
                  hover:bg-black hover:text-white 
